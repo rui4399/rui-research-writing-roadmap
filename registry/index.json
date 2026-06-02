@@ -1,0 +1,133 @@
+{
+  "schema_version": "0.1.0",
+  "updated": "2026-06-02",
+  "source": "rui4399/Rui split draft",
+  "repository_theme": "Rui Research Writing Roadmap",
+  "skills": [
+    {
+      "name": "theorem-prover",
+      "version": "0.0.0",
+      "author": "Rui Workbench",
+      "path": "skills/theorem-prover",
+      "summary": "Roadmap skill for proof planning, lemma decomposition, and correctness checks.",
+      "triggers": [
+        "prove theorem",
+        "lemma decomposition",
+        "proof check"
+      ],
+      "tools": [
+        "latex",
+        "python",
+        "symbolic-math"
+      ],
+      "domain": "math-research",
+      "difficulty": "advanced",
+      "tags": [
+        "math",
+        "proofs",
+        "roadmap"
+      ],
+      "status": "roadmap"
+    },
+    {
+      "name": "asymptotic-analyzer",
+      "version": "0.0.0",
+      "author": "Rui Workbench",
+      "path": "skills/asymptotic-analyzer",
+      "summary": "Roadmap skill for limits, rates, complexity, recurrences, and generating-function analysis.",
+      "triggers": [
+        "asymptotic analysis",
+        "recurrence",
+        "generating function"
+      ],
+      "tools": [
+        "python",
+        "symbolic-math",
+        "latex"
+      ],
+      "domain": "math-research",
+      "difficulty": "advanced",
+      "tags": [
+        "math",
+        "asymptotics",
+        "roadmap"
+      ],
+      "status": "roadmap"
+    },
+    {
+      "name": "polynomial-engine",
+      "version": "0.0.0",
+      "author": "Rui Workbench",
+      "path": "skills/polynomial-engine",
+      "summary": "Roadmap skill for modular tests, Eisenstein shifts, factorization, and Galois-oriented checks.",
+      "triggers": [
+        "polynomial factorization",
+        "eisenstein",
+        "galois check"
+      ],
+      "tools": [
+        "python",
+        "symbolic-math",
+        "latex"
+      ],
+      "domain": "math-research",
+      "difficulty": "advanced",
+      "tags": [
+        "math",
+        "polynomials",
+        "roadmap"
+      ],
+      "status": "roadmap"
+    },
+    {
+      "name": "latex-polisher",
+      "version": "0.0.0",
+      "author": "Rui Workbench",
+      "path": "skills/latex-polisher",
+      "summary": "Roadmap skill for notation-preserving paper and proof cleanup.",
+      "triggers": [
+        "polish latex",
+        "proof cleanup",
+        "paper notation"
+      ],
+      "tools": [
+        "latex",
+        "markdown",
+        "citation-check"
+      ],
+      "domain": "writing",
+      "difficulty": "high",
+      "tags": [
+        "latex",
+        "writing",
+        "roadmap"
+      ],
+      "status": "roadmap"
+    },
+    {
+      "name": "mcm-paper-writer",
+      "version": "0.0.0",
+      "author": "Rui Workbench",
+      "path": "skills/mcm-paper-writer",
+      "summary": "Roadmap skill for modeling-paper assumptions, methods, sensitivity analysis, and appendices.",
+      "triggers": [
+        "mcm paper",
+        "modeling paper",
+        "sensitivity analysis"
+      ],
+      "tools": [
+        "python",
+        "latex",
+        "plots"
+      ],
+      "domain": "writing",
+      "difficulty": "high",
+      "tags": [
+        "mcm",
+        "paper",
+        "roadmap"
+      ],
+      "status": "roadmap"
+    }
+  ]
+}
